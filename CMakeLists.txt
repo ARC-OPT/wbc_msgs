@@ -20,6 +20,8 @@ set(msg_files
   "msg/TaskStatus.msg"
   "msg/WbcTimingStats.msg"
   "msg/BipedControlTarget.msg"
+  "msg/QuadrupedControlTarget.msg"
+  "msg/QuadrupedTaskStatus.msg"
   "msg/BipedTaskStatus.msg"
 )
 

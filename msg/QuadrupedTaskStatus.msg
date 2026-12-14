@@ -1,0 +1,18 @@
+robot_control_msgs/RigidBodyState fr_foot_feedback
+robot_control_msgs/RigidBodyState fl_foot_feedback
+robot_control_msgs/RigidBodyState br_foot_feedback
+robot_control_msgs/RigidBodyState bl_foot_feedback
+robot_control_msgs/RigidBodyState body_pose_feedback
+robot_control_msgs/JointState joint_position_feedback
+
+wbc_msgs/TaskStatus fr_foot_task_status
+wbc_msgs/TaskStatus fl_foot_task_status
+wbc_msgs/TaskStatus br_foot_task_status
+wbc_msgs/TaskStatus bl_foot_task_status
+wbc_msgs/TaskStatus body_pose_task_status
+wbc_msgs/TaskStatus joint_position_task_status
+
+geometry_msgs/Wrench wrench_fr_foot
+geometry_msgs/Wrench wrench_fl_foot
+geometry_msgs/Wrench wrench_br_foot
+geometry_msgs/Wrench wrench_bl_foot

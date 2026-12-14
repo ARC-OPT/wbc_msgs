@@ -1,0 +1,7 @@
+robot_control_msgs/RigidBodyState fr_foot_setpoint
+robot_control_msgs/RigidBodyState fl_foot_setpoint
+robot_control_msgs/RigidBodyState br_foot_setpoint
+robot_control_msgs/RigidBodyState bl_foot_setpoint
+robot_control_msgs/RigidBodyState body_pose_setpoint
+robot_control_msgs/JointCommand joint_position_setpoint
+robot_control_msgs/Contacts contacts
